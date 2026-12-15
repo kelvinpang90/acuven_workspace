@@ -1,0 +1,11 @@
+# 白名单：默认忽略 E:\projects 下的一切，只收下面放行的文件。本仓库是公开的。
+/*
+!/.gitignore
+!/.gitattributes
+!/CLAUDE.md
+!/AGENTS.md
+!/scripts/
+!/playbooks/
+
+# 含账号安全状况与真实部署细节，只留本机
+/playbooks/ai_billing_hub-*.md
